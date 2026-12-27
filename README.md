@@ -78,13 +78,13 @@
 
 ## 🧩 项目面板 / PROJECT
 
-### [夜航实验室 · NightLab](https://github.com/evolution-ZZ/NightLab)
+### [夜航实验室 · NightLab 3.0](https://github.com/evolution-ZZ/NightLab)
 
-Codex 回了消息，仿真还在跑吗？我用 C# 做了一间像素实验室。桌牌显示 Codex 和 ChatGPT 的主对话，左上角的两个机舱分别显示子代理和辅助进程。单击工位可以关联求解器，再对照下方的磁盘和网络曲线观察负载。
+Codex 已经回了消息，求解器又跑了多久？我用 C# 做了一间像素实验室，让 Codex 和 ChatGPT 分坐青蓝与金橙工位。有人需要我确认时，机器人会举手，另一页也能收到提醒。3.0 可以独立跟踪关联进程，把回复完成和进程退出标在同一条 15 分钟时间轴上，还能核对 Codex 用量。
 
-[![夜航实验室动态预览 · 雨夜、流光和正在工作的像素机器人，画面使用模拟数据](https://raw.githubusercontent.com/evolution-ZZ/NightLab/main/docs/nightlab.svg)](https://www.evolutionz.com.cn/nightlab.html)
+[![夜航实验室动态预览 · 雨夜、流光和正在工作的像素机器人，画面使用模拟数据](https://raw.githubusercontent.com/evolution-ZZ/NightLab/v3.0.0/docs/nightlab.svg)](https://www.evolutionz.com.cn/nightlab.html)
 
-[交互导览](https://www.evolutionz.com.cn/nightlab.html) · [Windows x64 下载](https://github.com/evolution-ZZ/NightLab/releases/latest) · [C# 源码](https://github.com/evolution-ZZ/NightLab) · [静态大图](https://raw.githubusercontent.com/evolution-ZZ/NightLab/main/docs/preview.png)
+[交互导览](https://www.evolutionz.com.cn/nightlab.html) · [Windows x64 下载](https://github.com/evolution-ZZ/NightLab/releases/latest) · [C# 源码](https://github.com/evolution-ZZ/NightLab) · [时间轴示例](https://github.com/evolution-ZZ/NightLab/blob/v3.0.0/docs/timeline.png) · [MIT](https://github.com/evolution-ZZ/NightLab/blob/main/LICENSE)
 
 ### 其他项目
 
@@ -155,4 +155,3 @@ Codex 回了消息，仿真还在跑吗？我用 C# 做了一间像素实验室�
 > 「追求进步而非追求完美」
 >  
 > — Albert Zhou
-
