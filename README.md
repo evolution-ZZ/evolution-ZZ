@@ -80,11 +80,11 @@
 
 ### [夜航实验室 · NightLab](https://github.com/evolution-ZZ/NightLab)
 
-我把正在运行的 Codex 和 ChatGPT 对话放进一间像素实验室。机器人坐在各自的工位上，子代理从左上角的无人机舱出发。屏幕下方能看到每块物理磁盘的活动时间和网络上下行曲线。
+Codex 回了消息，仿真还在跑吗？我用 C# 做了一间像素实验室。桌牌显示 Codex 和 ChatGPT 的主对话，左上角的两个机舱分别显示子代理和辅助进程。单击工位可以关联求解器，再对照下方的磁盘和网络曲线观察负载。
 
-[![夜航实验室 · 模拟任务与系统监控画面](https://raw.githubusercontent.com/evolution-ZZ/NightLab/main/docs/preview.png)](https://www.evolutionz.com.cn/nightlab.html)
+[![夜航实验室动态预览 · 雨夜、流光和正在工作的像素机器人，画面使用模拟数据](https://raw.githubusercontent.com/evolution-ZZ/NightLab/main/docs/nightlab.svg)](https://www.evolutionz.com.cn/nightlab.html)
 
-[项目手记](https://www.evolutionz.com.cn/nightlab.html) · [Windows x64 下载](https://github.com/evolution-ZZ/NightLab/releases/latest) · [C# 源码](https://github.com/evolution-ZZ/NightLab)
+[交互导览](https://www.evolutionz.com.cn/nightlab.html) · [Windows x64 下载](https://github.com/evolution-ZZ/NightLab/releases/latest) · [C# 源码](https://github.com/evolution-ZZ/NightLab) · [静态大图](https://raw.githubusercontent.com/evolution-ZZ/NightLab/main/docs/preview.png)
 
 ### 其他项目
 
