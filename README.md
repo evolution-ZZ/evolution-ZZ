@@ -78,9 +78,19 @@
 
 ## 🧩 项目面板 / PROJECT
 
+### [夜航实验室 · NightLab](https://github.com/evolution-ZZ/NightLab)
+
+我把正在运行的 Codex 和 ChatGPT 对话放进一间像素实验室。机器人坐在各自的工位上，子代理从左上角的无人机舱出发。屏幕下方能看到每块物理磁盘的活动时间和网络上下行曲线。
+
+[![夜航实验室 · 模拟任务与系统监控画面](https://raw.githubusercontent.com/evolution-ZZ/NightLab/main/docs/preview.png)](https://www.evolutionz.com.cn/nightlab.html)
+
+[项目手记](https://www.evolutionz.com.cn/nightlab.html) · [Windows x64 下载](https://github.com/evolution-ZZ/NightLab/releases/latest) · [C# 源码](https://github.com/evolution-ZZ/NightLab)
+
+### 其他项目
+
 | 🚧 项目代号 | 📘 简介 | ⚙️ 技术 |
 |------------|--------|--------|
-| [**z-card-site**](https://github.com/evolution-ZZ/z-card-site/) | 简易个人名片 | `HTML`, `JavaScript` |
+| [**个人网站**](https://www.evolutionz.com.cn/) | 机械设计、控制仿真和桌面工具的项目记录 | `HTML`, `CSS`, `JavaScript` |
 | [**two-axis-gimbal-target-tracking-simulation**](https://github.com/evolution-ZZ/two-axis-gimbal-target-tracking-simulation) | 面向机载两自由度云台目标对准任务的仿真框架，实现 GNSS/IMU 姿态补偿、视线解算、级联控制、奇异区保护与 URDF/STL 可视化 | `Python`, `GNSS/IMU`, `Control Simulation`, `URDF`, `PyBullet` |
 
 ---
